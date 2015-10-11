@@ -23,7 +23,11 @@
         * Debian Packages
         * Redhat Package Manager
         * Cygwin Ports
-
+        
+    * Survey of Software Distribution Systems for Mobile Apps
+        * Google Play - Android App Store
+        * iTunes App Store
+        * BlackBerry App World
 
 ## Topics - Tools - Port Build Automation - FreeBSD
 
