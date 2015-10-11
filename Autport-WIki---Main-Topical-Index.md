@@ -79,7 +79,7 @@
            2. a broader and more serious design for Autport as a component of a management information system (MIS) model for software distribution within a SOHO LAN/cloud services network, furthermore as to provide normative, LAN-local _provenance_ services with regards to issue tracking, design analysis, and software development onto the free/open source _State of the Art_
            3. a baseline for technical documentation services, onto DITA, Java(R), a Common Object Request Broker (CORBA) communication services architecture, and the FreeBSD operating system
     * Autoport - Software Component Projects
-        * {Autport _Design Mastering_ Project](https://github.com/hpan-open/autoport)
+        * {Autport Design Mastering Project](https://github.com/hpan-open/autoport)
         * [Autport Management Schema](https://github.com/hpan-open/autoport-mgmt-schema)
         * Autoport - Documentation ([This Wiki](https://github.com/hpan-open/autoport/wiki/))
     * Corresponding Projects (Documentation TBD)
