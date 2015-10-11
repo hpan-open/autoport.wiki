@@ -21,7 +21,7 @@
         * See Also (Contemporary/Informative)
             * Topic: Common Logic
             * Topic: Ontology Definition Metamodel (ODM)
-    * Topic: Resource Description Format (RDF)
+    * Topic: Resource Description Framework (RDF)
         * Topic: RDF Abstract Data Model
             * Lexicon - Concepts: Tries, Tuples, Nodes, Resources, and Resource Properties
             * Application Concept: Reifying Tuples
