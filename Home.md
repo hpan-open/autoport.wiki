@@ -1,10 +1,31 @@
 # Autport WIki - Main Topical Index
 
-## Topics - Tools
+## Concepts - Academia
 
-* FreeBSD Process Jails
-* Poudriere
-* Ezjail
+* **Concept: Port (Software)**
+    * Desnos, N., Vauttier, S., Urtado, C., & Huchard, M. (2006). _[Automating the Building of Software Component Architectures](http://www.lgi2p.ema.fr/~urtado/Papers/EWSA06.pdf)_. In V. Gruhn & F. Oquendo (Eds.), Software Architecture: 3rd European Workshop on Software Architectures, Languages, Styles, Models, Tools, and Applications (EWSA), Revised selected papers (Vol. 4344, pp. 228–235). Springer. [[Catalog Entry at Mendeley](https://www.mendeley.com/research/automating-building-software-component-architectures/)] 
+
+* **Concept: Component-Based Architectures**
+    * Survey of Component Systems (Non-OS)
+        * CORBA Component Model
+        * OSGi
+        * ASF Maven
+        * Quicklisp
+        * Ruby Gems
+        * PERL's CPAN
+    * Survey of Software Distirbution Systems for Operating System Packages
+        * FreeBSD Ports
+        * FreeBSD `pkgng`
+        * Debian Packages
+        * Redhat Package Manager
+        * Cygwin Ports
+
+
+## Topics - Tools - Port Build Automation - FreeBSD
+
+* Concept: Process _Jails_ in the FreeBSD OS
+* Application: Poudriere
+* Appliation: Ezjail
 
 ## Topics - Development
 
